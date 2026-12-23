@@ -4,9 +4,10 @@
 
 ### Additions and New Features
 
+- Link the live Roosevelt catalog in [README.md](../README.md), distinguish published
+  requirements from the proposal and show how to check a Spring 2027 Schaumburg plan.
 - Organize Council materials and curriculum history in `catalog/` and course planning
   in `advising/`. Keep repository guidance and the changelog in `docs/`.
-
 - Extract the earlier degree maps and course rotation facts into
   [CURRICULUM_HISTORY.md](../catalog/CURRICULUM_HISTORY.md). Keep the original files and
   the superseded Word draft with its embedded review comment in local storage.
