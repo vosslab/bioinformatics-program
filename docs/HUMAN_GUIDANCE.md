@@ -15,3 +15,19 @@ origin belongs there too. Rules: [REPO_STYLE.md](REPO_STYLE.md).
 - Keep catalog materials in `catalog/` and advising materials in `advising/`.
   Reserve `docs/` for agent guidance and repository records.
 
+## Catalog editing
+
+- I work in ODT and use PDF for Graduate Council review. I enter the web
+  changes manually in the catalog's WYSIWYG editor.
+- Keep edits conservative. Use the humanizer checklist for minor wording changes
+  and preserve the published structure, course codes and degree map format.
+- Keep "hands-on" out of the proposed copy, even when it appears in the live
+  catalog. Capitalize Natural Science Foundation and Computational Foundation
+  as defined terms.
+- Show changes inline like Track Changes. Use dark red strikethrough for
+  deletions and subtle pale yellow highlighting for additions.
+- Keep the README focused on the current proposal and link to the live catalog.
+  Put revision history in the changelog.
+- Put BIOL 480 in the first fall of both maps. Plan for Schaumburg students
+  without labeling either map by campus.
+

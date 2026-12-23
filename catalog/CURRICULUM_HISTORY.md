@@ -1,6 +1,8 @@
 # Earlier bioinformatics degree plans
 
-The 2025-26 degree maps show why the two sample schedules need separate revisions.
+For the proposed four-semester schedules, see pages 5 and 6 of
+[graduate_council_catalog_entry.pdf](graduate_council_catalog_entry.pdf).
+The following analysis covers the 2025-26 degree maps.
 Both allocate 36 credits over four semesters, but they include different amounts of
 undergraduate work. Neither map is a schedule for the proposed 30-credit graduate degree.
 
@@ -19,9 +21,7 @@ requirements called for three. It also places CST 280 before CST 354. Students r
 on CST 354 to meet the algorithms prerequisite need the reverse order.
 
 Under the proposal, a student assigned a bridge takes two undergraduate courses
-(6 credits) outside the 30 graduate credits. Replacing two courses on the biology
-map and one on the computing map with graduate coursework would fix the credit totals.
-Each revised plan still needs a check against the core, elective and capstone requirements.
+(6 credits) outside the 30 graduate credits.
 
 ## Testing the earlier rotation
 

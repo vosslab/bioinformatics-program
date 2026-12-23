@@ -1,19 +1,36 @@
 # Graduate courses in Schaumburg
 
-**Plan campus time through electives.** None of the four proposed core courses had a
-Schaumburg meeting from Fall 2024 through Spring 2027. BIOL 453 and BIOL 463 were online.
-CST 436 and CST 467 met only in Chicago. Choosing three of four therefore requires at
-least one Chicago course if this pattern continues. A Schaumburg section of **CST 436
-Computing with Data in Python** would give students a local core option and could also
-serve as a computational elective for those who take the other three core courses.
+**Start with BIOL 480 Applications of Biotechnology.** Both degree maps place it in
+the first fall. It was the only one of the five proposed core courses with a Schaumburg
+room during the review period. Check the section format each fall.
+
+Students choose three core courses. BIOL 480 in Schaumburg and BIOL 453 and BIOL 463
+online could cover the core without a trip to Chicago. CST 436 and CST 467 met only
+in Chicago. The three BIOL courses cover 9 of the 12 required natural science credits.
+Students who choose this core need at least 3 more natural science credits and
+9 computing credits from electives.
+
+## Planning the biology degree map
+
+Check CST 280 before planning the second year. All three spring schedules listed
+it only in Chicago. Summer 2026 had an online section. See
+[bridge availability](BRIDGE_AVAILABILITY.md) for the sequence.
+
+In the second year, plan for CST 406 Big Data in the fall and BCHM 455 in the
+spring. CST 406 was online all three falls. Graduate students who have taken
+neither CST 250 nor CST 365 can usually get instructor consent.
+
+Check both CST 4XX slots together. CST 486 requires CST 280 and was online in
+Fall 2024 and Fall 2025. In Fall 2026 it met only in Chicago. The Spring 2027
+schedule listed no online CST elective from the program list. Confirm the
+BIOL 492 arrangement with the program.
 
 ## Spring 2027 advising
 
-For biology graduates taking CST 354 online, first check whether graduate enrollment
-is allowed during the bridge. If it is, pair the bridge with **BIOL 450-24** for a
+For biology graduates taking CST 354 online, pair it with **BIOL 450-24** for a
 regular face-to-face meeting. For students ready for graduate work in genomics,
 pair Dr. Bose's online **BIOL 483-98** with **BIOL 450-24**. These two graduate
-courses together cover the proposed six-credit natural science minimum. Account for
+courses together cover 6 of the 12 required natural science credits. Account for
 prior electives and individual preparation before recommending either combination.
 
 | Schaumburg course | CRN | Weekly meeting | Advising notes |
@@ -49,7 +66,8 @@ Fa, Sp and Su mean fall, spring and summer. S means a Schaumburg room, C a Chica
 room, O online, Z Zoom and U unresolved. Lowercase s and c indicate separate labs.
 A room can include hybrid or videoconferenced teaching. Each cell lists locations
 once regardless of section count. A dash means no matching section in the results.
-CST 436 appears once under core. CST 421 and MATH 409 are alternative listings for
+Each core course appears once. Students may count additional core courses as electives
+in the corresponding field. Each course counts once. CST 421 and MATH 409 are alternative listings for
 Data Mining.
 
 ### Graduate core courses
@@ -58,6 +76,7 @@ Data Mining.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | BIOL 453 | - | O | - | - | O | - | - | O |
 | BIOL 463 | - | - | O | O | - | O | O | - |
+| BIOL 480 | C S | - | - | Z | - | - | C S | - |
 | CST 436 | - | - | - | C | - | - | C | - |
 | CST 467 | - | C | - | - | C | - | - | C |
 
@@ -72,7 +91,6 @@ Data Mining.
 | BIOL 451 | Z c s | - | - | C S c s | - | - | C S c s | - |
 | BIOL 458 | Z | - | - | O | - | - | O | - |
 | BIOL 467 | - | Z c s | - | - | C S c s | - | - | C S c s |
-| BIOL 480 | C S | - | - | Z | - | - | C S | - |
 | BIOL 483 | O | - | O | O | U Z | O Z | O S | C O |
 | CHEM 436 | - | - | - | Z c | - | - | C c | - |
 | CHEM 452 | - | - | - | - | Z | - | - | - |

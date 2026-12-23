@@ -7,7 +7,7 @@ CST 354. CST 333 Database Systems is excluded from the bridge.
 
 ## Combining bridge and graduate courses
 
-If concurrent enrollment is permitted, pair online CST 354 with a graduate course
+During the first year, pair online CST 354 with a graduate course
 that meets in Schaumburg. In Spring 2027, BIOL 450-24 Cancer Biology is the strongest
 recurring option for a student with BIOL 301 or equivalent preparation. Only the
 graduate course counts toward the degree. See [GRADUATE_AVAILABILITY.md](GRADUATE_AVAILABILITY.md)
@@ -64,6 +64,20 @@ and "Face to Face" in different fields. The table follows the meeting location f
 
 For students coming from computing, Schaumburg listed CHEM 201 in both recent falls
 and BIOL 202 the following springs. Spring 2027 also lists BIOL 301 in Schaumburg.
+The computing degree map pairs fall CHEM 201 with spring BIOL 202. BIOL 202
+also requires MATH 121, MATH 122 or MATH 231.
+
+For the BIOL 301 alternative, the [undergraduate catalog](https://catalog.roosevelt.edu/undergraduate/courses/biol/)
+lists CHEM 211. The Spring 2027 section lists CHEM 210 or CHEM 211 with a C- or
+higher. Confirm eligibility for students with CHEM 210. CHEM 201 alone does
+not qualify students for BIOL 301. In the second fall, BIOL 463 requires
+BIOL 301 or equivalent preparation with a C- or higher. See the
+[graduate course notes](https://catalog.roosevelt.edu/graduate/courses/biol/).
+
+CHEM 211-20A met in Schaumburg in Fall 2024, 2025 and 2026. It required both
+CHEM 201 and CHEM 202 and a linked lab. CHEM 211 is a prerequisite option for
+BIOL 301, outside the proposed bridge list.
+
 Both Schaumburg CHEM 201 offerings and the Spring 2027 BIOL 301 listing require linked
 labs. BIOL 301 and BIOL 202 also overlap on Thursday mornings that spring. Confirm a
 lecture-only registration arrangement before promising a six-credit science bridge.
